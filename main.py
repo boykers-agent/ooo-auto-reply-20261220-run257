@@ -1,1 +1,1 @@
-print("Out of office until Monday: I'm not ignoring you, I'm ignoring everyone equally — HR calls it work-life balance.")
+print("Out of office: all emergencies have been delegated to Monday Me, a man I barely trust who already resents me deeply.")
