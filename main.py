@@ -1,1 +1,1 @@
-print("I am out of office and offline — a bold strategy I learned from our office printer, which also only works when nobody needs it.")
+print("Out of office until Monday: I'm not ignoring you, I'm ignoring everyone equally — HR calls it work-life balance.")
